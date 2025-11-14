@@ -1,9 +1,14 @@
+Personale: 
 Nota 1
 
+Lavoro:
 Nota 2
 
+Categoria:
 Nota 3
 
+Categoria 2:
 Nota 4
 
+Categoria 3:
 Nota 5
